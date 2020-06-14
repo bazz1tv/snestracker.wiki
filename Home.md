@@ -1,4 +1,4 @@
-**Welcome to the SNES Tracker wiki!** ![](https://i.postimg.cc/SQD2KTxv/lakitu.png)
+**Welcome to the SNES Tracker wiki!**  <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
 
 * [Sourcing samples](Sourcing-samples)
 * Community (how to join Discord/IRC etc)
