@@ -13,11 +13,9 @@ Foobar2000 plugins:
 https://www.foobar2000.org/components/view/foo_snesapu  
 https://www.foobar2000.org/components/view/foo_gep
 
-* **Further reading**  
-Lots of great utilities here:  
-https://www.romhacking.net/
-
-
 * **How can I convert WAVs to BRR?**  
 Google "BRR tools".
 
+* **Further reading**  
+Lots of great utilities here:  
+https://www.romhacking.net/
