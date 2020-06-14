@@ -20,4 +20,4 @@ Google "BRR tools".
 
 * **Further reading**  
 Lots of great utilities here:  
-https://www.romhacking.net/
+https://www.romhacking.net/utilities/
