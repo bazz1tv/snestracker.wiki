@@ -8,7 +8,7 @@ As well as ripping samples from SPC songs, this utility is also useful for rippi
 Use a ripping utility (which?) or easier, just find the SPC's to download from a SNES Music website (Google it..). Can't put the link here for copyrights etc.
 
 * **How can I PLAY .brr samples?**  
-SNESSOR '95 plays BRR quickly and directly from SNES ROMs (and outputs to WAV only).  
+SNESSOR '95 plays BRR quickly and directly from SNES ROMs. It can export to WAV only (not .brr).  
 
 * **How can I PLAY SPC tracks?**  
 Foobar2000 plugins:  
