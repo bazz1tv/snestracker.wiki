@@ -4,3 +4,4 @@ Welcome to the snestracker wiki! ![](https://i.postimg.cc/SQD2KTxv/lakitu.png)
 * Community (how to join Discord/IRC etc)
 * Song library (made something cool with SNES Tracker? Show it off here!)
 * How to compile
+* How to support this project
