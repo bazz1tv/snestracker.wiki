@@ -1,17 +1,17 @@
 Here is some useful information with regards obtaining samples for your SNES music making endevours!
 
-* **How can I rip .brr samples from a SNES ROM or SPC file?**
+* **How can I rip .brr samples from a SNES ROM or SPC file?**  
 https://github.com/noisecross/noiSNESs_Brr_Finder This is useful when you want to rip game SOUND EFFECTS and VOICE SAMPLES, i.e. the sounds from a SNES ROM that do not necessarily appear within SPC songs.
 
-* **How can I rip SPC files from a SNES ROM?**
+* **How can I rip SPC files from a SNES ROM?**  
 Use a ripping utility (which?) or easier, just find the SPC's to download from a SNES Music website (Google it..). Can't post link here for copyrights etc.
 
-* **How can I PLAY .brr samples?**
+* **How can I PLAY .brr samples?**  
 SNESSOR 95 plays BRR quickly and directly from SNES ROMs and outputs to WAV only.
 Foobar2000 plugins:
 https://www.foobar2000.org/components/view/foo_snesapu
 https://www.foobar2000.org/components/view/foo_gep
 
-* **How can I convert WAVs to BRR?**
+* **How can I convert WAVs to BRR?**  
 Google "BRR tools".
 
