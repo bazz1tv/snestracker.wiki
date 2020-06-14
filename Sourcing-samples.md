@@ -19,6 +19,7 @@ https://www.foobar2000.org/components/view/foo_gep
 Google "BRR tools".
 
 * **Further reading**  
-Lots of great utilities here:
+- https://github.com/bazzinotti/snestracker/issues/65
+- Lots of great utilities here:
   - https://www.romhacking.net/utilities/  
   - https://www.smwcentral.net/?p=section&s=tools
