@@ -4,6 +4,6 @@
 * Community (how to join Discord/IRC etc)
 * Song gallery (made something cool with SNES Tracker? Show it off here!)
 * How to compile
-* Troubleshooting
+* [Troubleshooting](Troubleshooting)
 * How to support this project
 
