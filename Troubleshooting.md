@@ -1,1 +1,1 @@
-Program won't launch? Make sure you have the "cursors" folder extracted, otherwise it won't launch. This is a [Known bug](https://github.com/bazzinotti/snestracker/issues/76)!
+Program won't launch? Make sure you have the "cursors" folder extracted, otherwise it won't launch. This is a [known bug](https://github.com/bazzinotti/snestracker/issues/76)!
