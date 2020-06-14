@@ -1,3 +1,4 @@
 Welcome to the snestracker wiki!
 
 * [Sourcing samples](Sourcing-samples)
+* Community (how to join Discord/IRC etc)
