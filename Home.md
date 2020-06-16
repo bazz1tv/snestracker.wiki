@@ -1,5 +1,7 @@
 **Welcome to the SNES Tracker wiki!** &nbsp;&nbsp;&nbsp; <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
 
+Hello! Is there a song in your heart? Let's get cracking. We've only just begun..
+
 * **[Sourcing samples](Sourcing-samples)**
 * **Song gallery** - made something cool with SNES Tracker? Show it off here!
 * **[How to build SNES Tracker](https://github.com/bazzinotti/snestracker/blob/master/Building.md)**
