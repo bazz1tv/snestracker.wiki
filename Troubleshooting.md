@@ -1,4 +1,4 @@
 Program won't launch? Make sure you have the "cursors" folder extracted, otherwise it won't launch. This is a [known bug](https://github.com/bazzinotti/snestracker/issues/76)!
 
 ### Related links
-* [Keyboard-Shortcuts](Keyboard-Shortcuts)
+* [Keyboard shortcuts](Keyboard-Shortcuts)
