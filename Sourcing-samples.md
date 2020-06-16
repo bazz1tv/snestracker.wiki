@@ -18,7 +18,7 @@ https://www.foobar2000.org/components/view/foo_gep
 * **How can I convert WAVs to BRR?**  
 Google "BRR tools".
 
-* **Further reading**  
+### Further reading
 Lots of great utilities here:
   - https://www.romhacking.net/utilities/  
   - https://www.smwcentral.net/?p=section&s=tools
