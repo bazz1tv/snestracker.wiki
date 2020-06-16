@@ -1,4 +1,4 @@
-Here is some useful information with regards obtaining samples for your SNES music making endevours! [Default instruments are planned](https://github.com/bazzinotti/snestracker/issues/65), but until then, make/rip/find your own:
+Do you hear what I hear? Here is some useful information with regards obtaining samples for your SNES music making endevours! [Default instruments are planned](https://github.com/bazzinotti/snestracker/issues/65), but until then, make/rip/find your own:
 
 * **How can I rip BRR samples from a SNES ROM or SPC file?**  
 https://github.com/noisecross/noiSNESs_Brr_Finder  
