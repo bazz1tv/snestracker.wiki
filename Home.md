@@ -4,7 +4,7 @@
 * **Song gallery** - made something cool with SNES Tracker? Show it off here!
 * **[How to build SNES Tracker](https://github.com/bazzinotti/snestracker/blob/master/Building.md)**
 * **[Keyboard shortcuts](Keyboard-Shortcuts)** - for the power users!
-* **Community**  
+* **Community spirit**  
 Feel free to join the new SNES Tracker [Discord Server](https://discord.gg/2WXEJU9). You may also join via IRC. Server: irc.esper.net Channel:#snestracker The Discord and IRC are bridged by snesbot :)
 * **[Troubleshooting](Troubleshooting)**
 * **[How to support this project](Support-SNES-Tracker)**
