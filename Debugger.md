@@ -2,7 +2,7 @@ The SNES Tracker release package contains a standalone debugger program (std.exe
 
 - Play SPC songs.
 - View and analyse memory usage.
-- View realtime playback and DSP parameters.
+- View and edit playback and DSP parameters in realtime.
 - Alter SPC properties.
 - RIP BRR samples from SPC files.
 - Export to WAV.
