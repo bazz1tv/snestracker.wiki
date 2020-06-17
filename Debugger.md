@@ -1,6 +1,6 @@
-The SNES Tracker release package contains a standalone debugger program (std.exe). It is useful for all sorts of things including:
+The SNES Tracker release package contains a standalone debugger program (std.exe). Use it to open an SPC song and it is useful for all sorts of things, including:
 
-- Play SPC songs.
+- SPC song playback.
 - View and analyse memory usage.
 - View and edit playback and DSP parameters in realtime.
 - Alter SPC properties.
