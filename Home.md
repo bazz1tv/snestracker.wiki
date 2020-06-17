@@ -8,5 +8,6 @@ Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just
 * **[Keyboard shortcuts](Keyboard-Shortcuts)** - for the power users!
 * **Community spirit**  
 Feel free to join the new SNES Tracker [Discord Server](https://discord.gg/2WXEJU9). You may also join via IRC. Server: irc.esper.net Channel:#snestracker The Discord and IRC are bridged by snesbot :)
+* **[Debugger](Debugger)**
 * **[Troubleshooting](Troubleshooting)**
 * **[How to support this project](Support-SNES-Tracker)**
