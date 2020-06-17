@@ -1,4 +1,4 @@
-The SNES Tracker release package contains a separate debugger program (std.exe). It is useful for all sorts of things which we can list here:
+The SNES Tracker release package contains a separate debugger program (std.exe). It is useful for all sorts of things including:
 
 - Play SPC songs.
 - View and analyse memory usage.
