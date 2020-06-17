@@ -3,3 +3,4 @@ The SNES Tracker release package contains a separate debugger program (std.exe).
 - Play SPC songs.
 - View memory usage.
 - RIP BRR samples from SPC files.
+- more...
