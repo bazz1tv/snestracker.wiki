@@ -1,4 +1,4 @@
-**Welcome to the SNES Tracker wiki!** &nbsp;&nbsp;&nbsp; <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
+### Welcome to the SNES Tracker wiki! &nbsp;&nbsp;&nbsp; <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
 
 Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just begun..
 
