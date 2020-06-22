@@ -6,7 +6,7 @@ Press space bar to activate a row, then use the 4 rows of keys on your keyboard 
 * **Changing octave**  
 Press the F-keys (top row of your keyboard) to change octave, then simply places notes in the usual way.
 
-* **Cycle active instument**  
+* **Cycle active instrument**  
 Shift + UP/DOWN.
 
 * **Cycle active sample**  
