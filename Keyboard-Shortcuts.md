@@ -20,3 +20,8 @@ Ctrl + ⬆️or⬇️.
 
 * **Remove selected pattern**  
 Ctrl + F9.
+
+change scale
+shift and tilda = 
+
+tilda = 
