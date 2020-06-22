@@ -21,7 +21,8 @@ Ctrl + ⬆️or⬇️.
 * **Remove selected pattern**  
 Ctrl + F9.
 
-change scale
-shift and tilda = 
+* **Change scale**
+Shift and tilde ~
 
-tilda = 
+* **change filter**
+Tilde ~
