@@ -22,7 +22,7 @@ Ctrl + ⬆️or⬇️.
 Ctrl + F9.
 
 * **Change scale**  
-Shift and tilde ~
+Shift + tilde ~
 
 * **Change filter**  
 Tilde ~
