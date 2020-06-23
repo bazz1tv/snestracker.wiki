@@ -31,4 +31,4 @@ Press the `F-keys` (top row of your keyboard) to change octave, then simply plac
 `Ctrl` + `O`
 
 * **Export SPC**  
-`Ctrl` + `E` export SPC.
+`Ctrl` + `E`
