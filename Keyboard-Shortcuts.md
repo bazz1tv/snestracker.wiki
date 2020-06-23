@@ -19,7 +19,7 @@ Press the `F-keys` (top row of your keyboard) to change octave, then simply plac
 `Ctrl` + ⬆️or⬇️.
 
 * **Remove selected pattern**  
-`Ctrl` + F9.
+`Ctrl` + `F9`.
 
 * **Change scale**  
 `Shift` + `tilde ~`
