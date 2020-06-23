@@ -1,34 +1,15 @@
 ### Lookin' for some shortcuts, baby this evenin'? Here we go!
 
-* **Play song**  
-Press `Return⏎`.
-
-* **Placing notes**  
-Press `space bar` to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.
-
-* **Changing octave**  
-Press the `F-keys` (top row of your keyboard) to change octave, then simply places notes in the usual way.
-
-* **Cycle active instrument**  
-`Shift` + ⬆️or⬇️
-
-* **Cycle active sample**  
-`Shift` + `Ctrl` + ⬆️or⬇️
-
-* **Cycle active pattern**  
-`Ctrl` + ⬆️or⬇️
-
-* **Remove selected pattern**  
-`Ctrl` + `F9`
-
-* **Change scale**  
-`Shift` + `Tilde ~`
-
-* **Change filter**  
-`Tilde ~`
-
-* **Open song**  
-`Ctrl` + `O`
-
-* **Export SPC**  
-`Ctrl` + `E`
+| Item | Command |
+| ------------- | ------------- |
+| **Play song**  |  Press `Return⏎` |
+| **Placing notes**  | Press `space bar` to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.  |
+| **Changing octave**  | Press the `F-keys` (top row of your keyboard) to change octave, then simply places notes in the usual way. |
+| **Cycle active instrument**  |  `Shift` + ⬆️or⬇️  |
+| **Cycle active sample**  |  `Shift` + `Ctrl` + ⬆️or⬇️  |
+| **Cycle active pattern**  |  `Ctrl` + ⬆️or⬇️  |
+| **Remove selected pattern**  |  `Ctrl` + `F9`  |
+| **Change scale**  |  `Shift` + `Tilde ~`  |
+| **Change filter**  |  `Tilde ~`  |
+| **Open song**  |  `Ctrl` + `O`  |
+| **Export SPC**  |  `Ctrl` + `E`  |
