@@ -28,7 +28,7 @@ Press the `F-keys` (top row of your keyboard) to change octave, then simply plac
 `Tilde ~`
 
 * **Open song**  
-`Ctrl` + `o`
+`Ctrl` + `O`
 
 * **Export SPC**  
-`Ctrl` + `e` export SPC.
+`Ctrl` + `E` export SPC.
