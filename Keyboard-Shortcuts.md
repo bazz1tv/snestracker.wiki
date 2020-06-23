@@ -1,7 +1,7 @@
 ### Lookin' for some shortcuts, baby this evenin'? Here we go!
 
 * **Play song**  
-Press Return.
+Press Return⏎.
 
 * **Placing notes**  
 Press space bar to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.
