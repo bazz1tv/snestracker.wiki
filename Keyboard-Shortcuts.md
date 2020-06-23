@@ -22,7 +22,7 @@ Press the `F-keys` (top row of your keyboard) to change octave, then simply plac
 `Ctrl` + `F9`.
 
 * **Change scale**  
-`Shift` + `tilde ~`
+`Shift` + `Tilde ~`
 
 * **Change filter**  
 `Tilde ~`
