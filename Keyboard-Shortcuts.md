@@ -13,7 +13,7 @@ Press the `F-keys` (top row of your keyboard) to change octave, then simply plac
 `Shift` + ⬆️or⬇️.
 
 * **Cycle active sample**  
-Shift + Ctrl + ⬆️or⬇️.
+`Shift` + `Ctrl` + ⬆️or⬇️.
 
 * **Cycle active pattern**  
 `Ctrl` + ⬆️or⬇️.
