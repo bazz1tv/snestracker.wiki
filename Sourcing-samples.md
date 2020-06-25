@@ -5,7 +5,7 @@ First a primer – what are instruments (.sti) and what are samples (.brr)? BRR 
 [Default instruments for SNES Tracker are planned](https://github.com/bazzinotti/snestracker/issues/65), but until then, make/rip/find your own samples and instruments:
 
 * **How can I rip Instruments from an SPC file?**  
-🆕😱 As of 24 June 2020 commits, this is now possible! Using the debugger, click the Instruments tab then right click the memory hex area when you see an instrument line light up. This will give an option to save as .sti (SNES Tracker Instrument) or .brr (raw sample).  
+🆕😱 As of 24 June 2020 commits, this is now possible! Using the debugger, open an SPC song, click the Instruments tab, then right-click the memory hex area when you see an instrument line light up. This will give an option to save as .sti (SNES Tracker Instrument) or .brr (raw sample).  
 ![](https://i.postimg.cc/Pr5TJK3h/Untitled-4.jpg)
 
 * **How can I rip BRR samples from a SNES ROM or SPC file?**  
