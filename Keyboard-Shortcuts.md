@@ -10,6 +10,6 @@
 | **Cycle active pattern**  |  `Ctrl` + ⬆️or⬇️  |
 | **Remove selected pattern**  |  `Ctrl` + `F9`  |
 | **Display: Toggle aspect**  |  `Shift` + `Tilde ~`  |
-| **Display: Change resize filter**  |  `Tilde ~`  |
+| **Display: Change scale filter**  |  `Tilde ~`  |
 | **Open song**  |  `Ctrl` + `O`  |
 | **Export SPC**  |  `Ctrl` + `E`  |
