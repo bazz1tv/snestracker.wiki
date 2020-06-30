@@ -1,4 +1,4 @@
-### Do you hear what I hear? Here is some useful information with regards obtaining instruments and samples for your SNES music making endevours!
+### Do you hear what I hear? Here is some useful information with regards to obtaining instruments and samples for your SNES music making endevours!
 
 First a primer – what are instruments (.sti) and what are samples (.brr)? BRR is a raw sound. If you import a BRR into SNES Tracker (or any tracker, for that matter) it may sound odd until you give it some instrument settings (ADSR, loop point etc) and choose a good key to play it in. Instruments on the other hand, contain both a BRR sound sample (or white noise) and pre-set ADSR data, so are likely to sound great, ready for placing directly into your song.
 
