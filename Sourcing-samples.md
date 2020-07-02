@@ -27,7 +27,7 @@ SNESSOR '95 plays BRR quickly and directly from SNES ROMs. It can export to WAV 
 Google "BRR tools".
 
 ### Further reading
-Lots of great utilities here:
-  - https://www.romhacking.net/utilities/  
-  - https://www.smwcentral.net/?p=section&s=tools
+  - Lots of great utilities here:
+    - https://www.romhacking.net/utilities/  
+    - https://www.smwcentral.net/?p=section&s=tools
   - BRR Sample pack by musicalman: https://www.smwcentral.net/?p=section&a=details&id=20745
