@@ -19,7 +19,7 @@ Use a ripping utility (which?) or easier, just find the SPC's to download from a
 SNESSOR '95 plays BRR quickly and directly from SNES ROMs. It can export to WAV only (not BRR).  
 
 * **How can I PLAY SPC tracks?**  
-  - PC or Mac: [foorbar2000](https://www.foobar2000.org/) with either of these plugins:  
+  - PC or Mac: [foobar2000](https://www.foobar2000.org/) with either of these plugins:  
 https://www.foobar2000.org/components/view/foo_snesapu  
 https://www.foobar2000.org/components/view/foo_gep  
   - Real SNES: use a flash cart such as SD2SNES.
