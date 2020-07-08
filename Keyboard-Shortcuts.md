@@ -12,6 +12,7 @@
 | **Cycle active sample**  |  `Shift` + `Ctrl` + ⬆️or⬇️  |
 | **Cycle active pattern**  |  `Ctrl` + ⬆️or⬇️  |
 | **Remove selected pattern**  |  `Ctrl` + `F9`  |
+| **Toggle cursor track**  |  `Tab` or `Shift` + `Tab`  |
 | **Open song**  |  `Ctrl` + `O`  |
 | **Export SPC**  |  `Ctrl` + `E`  |
 | **Display: Toggle aspect**  |  `Shift` + `Tilde ~`  |
