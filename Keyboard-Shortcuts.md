@@ -3,7 +3,7 @@
 | Item | Command |
 | ------------- | ------------- |
 | **Play song / Stop song**  |  Press `Return⏎` |
-| **Placing notes**  | Press `space bar` to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.   ![keyboard layout diagram](https://i.postimg.cc/0yP1YTry/keyboard.jpg) |
+| **Placing notes**  | Press `space bar` to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.   ![keyboard layout diagram](https://i.postimg.cc/YqXzRgCL/keyboard.png) |
 | **Changing octave**  | Press the `F-keys` (top row of your keyboard) to change octave, then simply places notes in the usual way. |
 | **Delete note**  |  `Del`  |
 | **Delete note (and shift notes up)**  |  `Backspace`  |
