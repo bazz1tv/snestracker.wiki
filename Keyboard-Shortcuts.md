@@ -1,6 +1,6 @@
 ### Lookin' for some shortcuts, baby this evenin'? Here we go!
 
-| ![middot](https://via.placeholder.com/15/a692f1/000000?text=+) Item | ![middot](https://via.placeholder.com/15/a692f1/000000?text=+) Command |
+| ![middot](https://via.placeholder.com/11/a692f1/000000?text=+) Item | ![middot](https://via.placeholder.com/11/a692f1/000000?text=+) Command |
 | ------------- | ------------- |
 | **Play song / Stop song**  |  Press `Return⏎` |
 | **Placing notes**  | Press `space bar` to activate a row, then use the 4 rows of keys on your keyboard (1-0, Q-P, A-L, Z-M) to place various notes.   ![keyboard layout diagram](https://i.postimg.cc/76RXQNht/keyboard.png) |
