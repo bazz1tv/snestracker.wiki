@@ -8,4 +8,4 @@ Other great ways to show your support are by checking out [tshirts](https://bazz
 <a href="https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/05/mockup-22a5493f-768x768.png" alt="Bazz tshirt" width="200" height="200"></a>
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-mug-japan-sfc-colors/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-63318719-768x768.png" alt="SNES Tracker mug" width="200" height="200"></a>
 
-And why not spread the word if you know someone who is a SNES Lover? http://www.snestracker.com is the place to start!
+And why not spread the word if you know someone who is a SNES lover? http://www.snestracker.com is the place to start!
