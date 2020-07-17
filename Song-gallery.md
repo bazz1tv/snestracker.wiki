@@ -1,6 +1,6 @@
 ### Let the music play! 🎵
 
-Want to share your music with the SNES Tracker community, and beyond? Add your songs to this page!  
+Share your music with the SNES Tracker community, and beyond! Simply add your songs to this little page!  
 
 Suggestion: link to your .stp, .spc, and/or opus/mp3, and add a short description, with your name.
 
