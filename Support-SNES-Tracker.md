@@ -1,6 +1,6 @@
 If you'd like to show your support please get involved, try this software, and check out the SNES Tracker Patreon page which supports the passionate creator of this project, Bazz:
 
-https://www.patreon.com/bazz1
+- [www.patreon.com/bazz1](https://www.patreon.com/bazz1)
 
 Other great ways to show your support are by checking out the [SNES Tracker Gift Shop](https://bazz1.com/collections/snestracker/)!
 
@@ -9,6 +9,6 @@ Other great ways to show your support are by checking out the [SNES Tracker Gift
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-soft-bitty-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-b4102b34-300x300.png" alt="SNES Tracker mug" width="200" height="200"></a>
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-dark-music-maker-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-91cb34fb-768x768.png" alt="SNES Tracker mug" width="200" height="200"></a>
 
-And why not spread the word if you know someone who is a SNES lover? http://www.snestracker.com is the place to start!
+And why not spread the word if you know someone who is a SNES lover? [www.snestracker.com](http://www.snestracker.com) is the place to start!
 
 <a href="https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/05/mockup-22a5493f-768x768.png" alt="Bazz tshirt" width="200" height="200"></a>
