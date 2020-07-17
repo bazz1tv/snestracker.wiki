@@ -2,7 +2,7 @@ If you'd like to show your support please get involved, try this software, and c
 
 https://www.patreon.com/bazz1
 
-Other great ways to show your support are by checking out [tshirts](https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/) and [mugs](https://bazz1.com/shop/snestracker/snes-tracker-mug-japan-sfc-colors/). More designs coming soon!  
+Other great ways to show your support are by checking out SNES Tracker [tshirts and mugs](https://bazz1.com/collections/snestracker/)!
 
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-mug-usa/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-98bdcd5b-768x768.png" alt="SNES Tracker mug" width="200" height="200"></a>
 <a href="https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/05/mockup-22a5493f-768x768.png" alt="Bazz tshirt" width="200" height="200"></a>
