@@ -1,3 +1,5 @@
+<img src="https://i.postimg.cc/2jhmZ5fM/snes-tracker-logo.png" alt="SNES Tracker logo" align="right" width="120" />
+
 ### Welcome to the SNES Tracker wiki! &nbsp;&nbsp;&nbsp; <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
 
 Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just begun..
