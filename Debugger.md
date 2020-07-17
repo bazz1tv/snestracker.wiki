@@ -22,4 +22,4 @@ The default view primarily consists of the Memory Area, identified by various sh
 - Read+Write gives cyan
 - The echo buffer (if active) is represented by a relatively large yellow region whose size is in correlation with the set echo delay value (EDL).
 
-![Debugger key](https://i.postimg.cc/g03vDK03/debugger.gif)
+![Debugger key](https://i.postimg.cc/pdBmrcTc/debugger.gif)
