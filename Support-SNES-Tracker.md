@@ -9,7 +9,7 @@ Other great ways to show your support are by checking out the [SNES Tracker Gift
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-soft-bitty-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-59a9d88c-768x768.png" alt="SNES Tracker mug" width="150" height="150"></a>
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-dark-music-maker-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-91cb34fb-768x768.png" alt="SNES Tracker mug" width="150" height="150"></a>
 <a href="https://bazz1.com/shop/snestracker/snes-tracker-white-mint-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-7b417478-768x768.png" alt="SNES Tracker mug" width="150" height="150"></a>
-<a href="https://bazz1.com/shop/snestracker/snes-tracker-keyboard-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-5a277eda.png" alt="SNES Tracker mug" width="170" height="170"></a>
+<a href="https://bazz1.com/shop/snestracker/snes-tracker-keyboard-mug/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-5a277eda.png" alt="SNES Tracker mug" width="150" height="150"></a>
 
 
 And why not spread the word if you know someone who is a SNES lover? [www.snestracker.com](http://www.snestracker.com) is the place to start!
