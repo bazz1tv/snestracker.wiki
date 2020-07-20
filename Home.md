@@ -8,7 +8,7 @@ Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just
 * **[Keyboard shortcuts](Keyboard-Shortcuts)** – not just for power users!
 * **Community spirit**
   * 💜 **[How to support this project](Support-SNES-Tracker)**
-  * 😊 Fancy some chit-chat? Join the SNES Tracker chatrooms via [Discord](https://discord.snestracker.com) or IRC (Server: irc.esper.net Channel:#snestracker). Discord and IRC are bridged by snesbot!
+  * 😄 Fancy some chit-chat? Join the SNES Tracker chatrooms via [Discord](https://discord.snestracker.com) or IRC (Server: irc.esper.net Channel:#snestracker). Discord and IRC are bridged by snesbot!
   * 🐦 Like a bird? Wanna fly away? Try Twitter! https://twitter.com/snestracker1
 * **[Debugger](Debugger)**
 * **[Troubleshooting](Troubleshooting)**
