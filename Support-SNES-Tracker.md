@@ -1,6 +1,6 @@
-If you'd like to show your support please get involved, try this software, and check out the SNES Tracker Patreon page which supports the passionate creator of this project, Bazz:
+If you'd like to show your support💜 please get involved, try this software, and check out the SNES Tracker Patreon page which supports the passionate creator of this project, Bazz:
 
-- 💜 [www.patreon.com/bazz1](https://www.patreon.com/bazz1)
+- [www.patreon.com/bazz1](https://www.patreon.com/bazz1)
 
 Other great ways to show your support are by checking out the [SNES Tracker Gift Shop](https://bazz1.com/collections/snestracker/)! 🎁
 
