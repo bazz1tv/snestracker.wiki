@@ -14,4 +14,4 @@ Other great ways to show your support are by checking out the [SNES Tracker Gift
 
 And why not spread the word if you know someone who is a SNES lover? [www.snestracker.com](http://www.snestracker.com) is the place to start!
 
-<a href="https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/05/mockup-22a5493f-768x768.png" alt="Bazz tshirt" width="200" height="200"></a>
+<a href="https://bazz1.com/shop/t-shirts/bazz-short-sleeve-unisex-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/05/mockup-22a5493f-768x768.png" alt="Bazz tshirt" width="200" height="200"></a> &nbsp;&nbsp;&nbsp; <a href="https://bazz1.com/shop/t-shirts/snes-tracker-silver-oj-mens-t-shirt/" rel="noopener noreferrer" target="_blank"><img src="https://bazz1.com/wp-content/uploads/2020/07/mockup-83aea116-768x768.png" alt="SNES Tracker tshirt" width="200" height="200"></a>
