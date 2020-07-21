@@ -4,7 +4,7 @@ Share your music with the SNES Tracker community, and beyond! Simply add your so
 
 | Date added | Song | Notes |
 | ------------- | ------------- | ------------- |
-| 19 Jul 2020  |  Say So by Doja Cat (Bazz's Remix) [[.sts](./songs/Bazz-SaySo.sts)] [[SoundCloud](https://soundcloud.com/snestracker/say-so)] | Made with SNES Tracker v0.1.1, exclusively available on [Patreon](https://patreon.snestracker.com)! Play using SNES Tracker v0.1.1 or above to hear the full splendour – older versions don't support echo, panning etc. |
+| 19 Jul 2020  |  Say So (Bazz's Remix) [[.sts](./songs/Bazz-SaySo.sts)] [[SoundCloud](https://soundcloud.com/snestracker/say-so)] | This is Doja Cat's top 10 hit transformed into 16-bit glory! Made with SNES Tracker v0.1.1, exclusively available on [Patreon](https://patreon.snestracker.com)! Play using SNES Tracker v0.1.1 or above to hear the full splendour – older versions don't support echo, panning etc. |
 | - | - | - |
 | - | - | - |
 
