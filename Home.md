@@ -1,6 +1,7 @@
 ### Welcome to the SNES Tracker wiki! &nbsp;&nbsp;&nbsp; <img src="https://i.postimg.cc/SQD2KTxv/lakitu.png" />
 <img src="https://i.postimg.cc/2jhmZ5fM/snes-tracker-logo.png" alt="SNES Tracker logo" align="right" width="120" />
-Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just begun..
+Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just begun..<br>
+&nbsp;<br>
 
 * **[Sourcing samples](Sourcing-samples)**
 * **[Song gallery](Song-gallery)** – made something cool with SNES Tracker? Show it off here!
