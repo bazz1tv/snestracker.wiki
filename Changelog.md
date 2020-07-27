@@ -32,13 +32,17 @@
 
 
 # v0.1.0
+## New Features
 - Warnings about unsaved changes on exit/new/open.
-- Implement backwards / forwards compatible file formats for Song (STS) and Instrument (STI)
+- backwards / forwards compatible file formats for Song (STS) and the all new Instrument (STI)
 - Debugger can now rip complete instruments from SPC files (BRR samples with preserved ADSR envelope data) for use directly in your own songs.
 - Add DialogBoxes to UI
 - Keyboard Shortcuts: Ctrl-O open song and Ctrl-E export SPC
-- Pattern data beyond the set length now gets saved to your Song for safe keeping :thumbsup: 
-- [apudriver] better hardware Key Off handling = better sound quality. now there's no pops or clicks
+## Bug Fixes
 - [libgme_m] fill in missing memory read/write reports (color info is more accurate now)
+## Other
+- [apudriver] better hardware Key Off handling = better sound quality. now there's no pops or clicks
 - Enable many of the greyed out GUI elements, including: Sample Save/Clear Instrument Load/Save/Zap, Sample loop point adjustment,
 - BRR Size info is now viewable from Sample Editor, and the controls are greyed out when sample is not loaded (intuitive)
+- Pattern data beyond the set length now gets saved to your Song for safe keeping :thumbsup: 
+
