@@ -1,0 +1,36 @@
+# v0.1.1
+
+## New Features
+- Stereo panning.
+- Fine tune.
+- Echo Settings.
+- Instrument playback and MIDI input - easily preview instruments directly from the program!
+- Live updates - change instruments and settings while a song is playing, and hear the changes in real time.
+- New App Logo icon <3
+
+## Usability
+- Better menus (better layouts, nicer colors!)
+- Recent files list.
+- Additional Pattern Controls (move up/down, del, clr)
+- Play from playhead (not just play from start of pattern). [#108](https://github.com/bazzinotti/snestracker/issues/108)
+- Warnings about unsaved changes on exit/new/open.
+- Highlighted pattern row numbers (easier to keep your place when entering repeating notes e.g. drum patterns).
+- STI (SNES Tracker Instrument) file format updated to include non-hardware ADSR.
+- Instrument Duplication (quickly copy instrument to change ADSR, PAN, or finetune settings)
+
+## Compatibility
+- c700 (AddMusicM) BRR file format now supported. [#72](https://github.com/bazzinotti/snestracker/issues/72)
+
+## Bug Fixes
+- visual bug when switching to pattern of less rows [#36](https://github.com/bazzinotti/snestracker/issues/36)
+- long press of button occasionally getting 'stuck' [#120](https://github.com/bazzinotti/snestracker/issues/120)
+- [BUG] Program won't launch if /cursors folder is not present [#76](https://github.com/bazzinotti/snestracker/issues/76)
+- Vague "File Not Found" Error Handling [#10](https://github.com/bazzinotti/snestracker/issues/10)
+- Lots of undocumented fixes!!
+
+## Other
+- Add Checkbox GUI element [#50](https://github.com/bazzinotti/snestracker/issues/50)
+
+
+# v0.1.0
+NEW FEATURE: Debugger can now rip complete instruments from SPC files (BRR samples with preserved ADSR envelope data) for use directly in your own songs.
