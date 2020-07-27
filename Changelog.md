@@ -13,7 +13,6 @@
 - Recent files list.
 - Additional Pattern Controls (move up/down, del, clr)
 - Play from playhead (not just play from start of pattern). [#108](https://github.com/bazzinotti/snestracker/issues/108)
-- Warnings about unsaved changes on exit/new/open.
 - Highlighted pattern row numbers (easier to keep your place when entering repeating notes e.g. drum patterns).
 - STI (SNES Tracker Instrument) file format updated to include non-hardware ADSR.
 - Instrument Duplication (quickly copy instrument to change ADSR, PAN, or finetune settings)
@@ -33,7 +32,8 @@
 
 
 # v0.1.0
-- Implement extendable file formats for Song (STS) and Instrument (STI)
+- Warnings about unsaved changes on exit/new/open.
+- Implement backwards / forwards compatible file formats for Song (STS) and Instrument (STI)
 - Debugger can now rip complete instruments from SPC files (BRR samples with preserved ADSR envelope data) for use directly in your own songs.
 - Add DialogBoxes to UI
 - Keyboard Shortcuts: Ctrl-O open song and Ctrl-E export SPC
