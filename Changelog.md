@@ -3,7 +3,7 @@
 ## New Features
 - Stereo panning.
 - Fine tune.
-- Echo Settings.
+- Echo Settings. #80
 - Instrument playback and MIDI input - easily preview instruments directly from the program!
 - Live updates - change instruments and settings while a song is playing, and hear the changes in real time.
 - New App Logo icon <3
