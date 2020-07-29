@@ -4,7 +4,7 @@
 - Stereo panning.
 - Fine tune.
 - Echo Settings. [#80](https://github.com/bazzinotti/snestracker/issues/80)
-- Instrument playback and MIDI input - easily preview instruments directly from the program!
+- Instrument playback and MIDI input - easily preview instruments directly from the program! [#43](https://github.com/bazzinotti/snestracker/issues/43)
 - Live updates - change instruments and settings while a song is playing, and hear the changes in real time.
 - New App Logo icon <3
 
