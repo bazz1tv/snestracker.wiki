@@ -2,7 +2,7 @@
 
 ## New Features
 - Stereo panning.
-- Fine tune.
+- Fine tune. [#111](https://github.com/bazzinotti/snestracker/issues/111)
 - Echo Settings. [#80](https://github.com/bazzinotti/snestracker/issues/80)
 - Instrument playback and MIDI input - easily preview instruments directly from the program! [#43](https://github.com/bazzinotti/snestracker/issues/43)
 - Live updates - change instruments and settings while a song is playing, and hear the changes in real time.
