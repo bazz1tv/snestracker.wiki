@@ -10,7 +10,7 @@
 
 ## Usability
 - Better menus (better layouts, nicer colors!)
-- Recent files list.
+- Recent files list. [#84](https://github.com/bazzinotti/snestracker/issues/84)
 - Additional Pattern Controls (move up/down, del, clr)
 - Play from playhead (not just play from start of pattern). [#108](https://github.com/bazzinotti/snestracker/issues/108)
 - Highlighted pattern row numbers (easier to keep your place when entering repeating notes e.g. drum patterns).
