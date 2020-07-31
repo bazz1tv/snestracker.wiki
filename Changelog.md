@@ -1,4 +1,4 @@
-# v0.1.1
+# SNES Tracker v0.1.1
 
 ## New Features
 - Stereo panning.
@@ -32,7 +32,7 @@
 - Add Checkbox GUI element [#50](https://github.com/bazzinotti/snestracker/issues/50)
 
 
-# v0.1.0
+# SNES Tracker v0.1.0
 ## New Features
 - Warnings about unsaved changes on exit/new/open.
 - backwards / forwards compatible file formats for Song (STS) and the all new Instrument (STI)
