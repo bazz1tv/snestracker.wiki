@@ -16,6 +16,7 @@
 - Highlighted pattern row numbers (easier to keep your place when entering repeating notes e.g. drum patterns).
 - STI (SNES Tracker Instrument) file format updated to include non-hardware ADSR.
 - Instrument Duplication (quickly copy instrument to change ADSR, PAN, or finetune settings)
+- Window Title Bar shows the currently open file name.
 
 ## Compatibility
 - c700 (AddMusicM) BRR file format now supported. [#72](https://github.com/bazzinotti/snestracker/issues/72)
