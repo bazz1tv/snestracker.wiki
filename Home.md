@@ -5,7 +5,7 @@ Hello! Is there a 16-bit song in your heart? Let's get cracking. We've only just
 
 * **[Sourcing samples](Sourcing-samples)**
 * **[Song gallery](Song-gallery)** – made something cool with SNES Tracker? Show it off here!
-* **[How to build SNES Tracker](https://github.com/bazzinotti/snestracker/blob/master/Building.md)**
+* **[How to download or build SNES Tracker](https://github.com/bazzinotti/snestracker/blob/master/Building.md)**
 * **[Keyboard shortcuts](Keyboard-Shortcuts)** – not just for power users!
 * **Community spirit**
   * 💜 **[How to support this project](Support-SNES-Tracker)**
