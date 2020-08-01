@@ -33,6 +33,7 @@
 
 
 # SNES Tracker v0.1.0
+Available at https://github.com/bazzinotti/snestracker/releases  
 ## New Features
 - Warnings about unsaved changes on exit/new/open.
 - backwards / forwards compatible file formats for Song (STS) and the all new Instrument (STI)
