@@ -35,7 +35,7 @@ Currently available on [Patreon](https://patreon.snestracker.com/) and bundled w
 
 
 # SNES Tracker v0.1.0
-Available at https://github.com/bazzinotti/snestracker/releases  
+Available at https://github.com/bazzinotti/snestracker/releases/tag/v0.1.0
 ## New Features
 - Warnings about unsaved changes on exit/new/open.
 - backwards / forwards compatible file formats for Song (STS) and the all new Instrument (STI)
