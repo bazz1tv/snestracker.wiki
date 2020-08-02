@@ -1,5 +1,7 @@
 # SNES Tracker v0.1.1
 
+Currently available on [Patreon](https://patreon.snestracker.com/) and bundled with items at the [gift shop](https://shop.snestracker.com).
+
 ## New Features
 - Stereo panning.
 - Fine tune. [#111](https://github.com/bazzinotti/snestracker/issues/111)
