@@ -12,8 +12,7 @@ Using SNES Tracker v0.1.1 or above, it is possible to rip not only BRR, but also
 It is possible to rip BRR sound samples from ROM files directly using [noiSNESs_Brr_Finder](https://github.com/noisecross/noiSNESs_Brr_Finder). This utility is useful for ripping game SOUND EFFECTS and VOICE SAMPLES, i.e. the sounds from a SNES ROM that do not necessarily appear within SPC songs.
 
 * **How can I rip SPC files from a SNES ROM?**  
-Launch a game with [Snes9x](http://www.snes9x.com/), and when the song you want to rip is playing, click `File` ➤ `Save Other` ➤ `Save SPC data`. This will save the song to an SPC file in the `/SPCs` folder within your main Snes9x folder.
-
+Launch a game with [Snes9x](http://www.snes9x.com/), and when the song you want to rip is playing, click `File` ➤ `Save Other` ➤ `Save SPC data`. This will save the song to an SPC file in the `/SPCs` folder within your main Snes9x folder.  
 Or easier, just find the SPC's to download from a SNES Music website (Google it..). Can't put the link here for copyrights etc.
 
 * **How can I PLAY BRR samples?**  
