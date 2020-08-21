@@ -1,6 +1,8 @@
 ### Oh no, what's gone wrong, babe? Let's see if we can help you...
 
-* **Program won't launch?** Make sure you have the "cursors" folder extracted, otherwise it won't launch. This was a [known bug](https://github.com/bazzinotti/snestracker/issues/76), fixed in version 0.1.1 of SNES Tracker.
+* **Program won't launch?**  
+  * Ensure you have the "cursors" folder extracted, otherwise it won't launch. This was a [known bug](https://github.com/bazzinotti/snestracker/issues/76), fixed in version 0.1.1 of SNES Tracker.
+  * Try deleting the recent file entries from `C:\Users\????\AppData\Roaming\Black_Hole_Studios\SNES_Tracker\preferences.ini` - sometimes strange entries in this file can prevent the program from launching.
 
 * **Program launched but doesn't look how I was expecting.** The SNES Tracker package contains two executable programs, the main program and the debugger. Make sure you are running the main program!
 
