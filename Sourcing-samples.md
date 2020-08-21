@@ -16,7 +16,7 @@ Launch a game with [Snes9x](http://www.snes9x.com/), and when the song you want 
 Or often easier, just find the SPC's to download from a SNES Music website (Google it..). Can't put the link here for copyrights etc.
 
 * **How can I PLAY BRR samples?**  
-SNESSOR '95 plays BRR quickly and directly from SNES ROMs. It can export to WAV only (not BRR). And of course within SNES Tracker you can of course import a BRR, assign to an Instrument, then use your keyboard or MIDI keyboard to preview it.  
+SNESSOR '95 plays BRR quickly and directly from SNES ROMs. It can export to WAV only (not BRR). And of course within SNES Tracker you can import a BRR, assign to an Instrument, then use your keyboard or MIDI keyboard to preview it.  
 
 * **How can I PLAY SPC tracks?**  
   - PC or Mac: [foobar2000](https://www.foobar2000.org/) with plugins [foo_snesapu](https://www.foobar2000.org/components/view/foo_snesapu) or [foo_gep](https://www.foobar2000.org/components/view/foo_gep).  
