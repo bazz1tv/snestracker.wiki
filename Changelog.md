@@ -1,8 +1,12 @@
-# SNES Tracker v0.2.0
+# v0.2.1 (unreleased)
+
+- Fixes pattern transition lag under certain circumstances [#140](https://github.com/bazzinotti/snestracker/issues/140)
+- Updated UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
+- ?
+
+# v0.2.0
 
 Available only to [Patreon Subscribers](https://patreon.snestracker.com).
-
-the ".2" series of SNES Tracker will see many frequent releases as I roll out gradual bug fixes, improvements and new features.
 
 ## Bug Fixes
 
@@ -15,7 +19,7 @@ the ".2" series of SNES Tracker will see many frequent releases as I roll out gr
 
 - As prep for adding in SPD effect commands -  Change default SPD to 8 and unlock the adjustment. Technical jargon: Note that this doesn't behave like a traditional SPD yet! and only BPM will affect playback speed for now. I plan on having SPD of 8 reflect the BPM when each row is a 16th note, and adding SPD adjustment commands! woot woot
 
-# SNES Tracker v0.1.1
+# v0.1.1
 Available at https://github.com/bazzinotti/snestracker/releases/tag/v0.1.1  
 
 ## New Features
@@ -50,7 +54,7 @@ Available at https://github.com/bazzinotti/snestracker/releases/tag/v0.1.1
 - Add Checkbox GUI element [#50](https://github.com/bazzinotti/snestracker/issues/50)
 
 
-# SNES Tracker v0.1.0
+# v0.1.0
 Available at https://github.com/bazzinotti/snestracker/releases/tag/v0.1.0
 ## New Features
 - Warnings about unsaved changes on exit/new/open.
