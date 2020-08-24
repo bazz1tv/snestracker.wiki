@@ -1,4 +1,4 @@
-# v0.2.1 (unreleased)
+# v0.2.1 (unreleased / ongoing)
 
 - Fixes pattern transition lag under certain circumstances [#140](https://github.com/bazzinotti/snestracker/issues/140)
 - Updated UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
