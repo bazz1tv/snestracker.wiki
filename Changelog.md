@@ -6,7 +6,7 @@
 
 # v0.2.0
 
-Available only to [Patreon Subscribers](https://patreon.snestracker.com).
+Available only to [Patreon Supporters](https://patreon.snestracker.com).
 
 ## Bug Fixes
 
