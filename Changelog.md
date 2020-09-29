@@ -2,8 +2,14 @@
 
 ![v0.2.1 new UI](./gfx/v0.2.1.png)
 
-- Updated UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
-- Add Wiki, Soundcloud, and Twitter links to the About Menu.
+- Add Wiki, Soundcloud, Stream (Twitch), and Twitter links to the About Menu.
+- Nicer UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
+  - Additionally, I removed the Sequence Length field, as it wasn't very useful.
+
+Under the Hood improvements:
+- Text objects can now control the background color
+- Sonic the Hedgehog now powers the Main_Window class (inside joke from SNES Tracker Twitch stream)
+- The background colors are properly located in the Colors UI array.
 
 Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
 
