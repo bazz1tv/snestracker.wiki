@@ -1,12 +1,14 @@
-# v0.2.1 (unreleased / ongoing)
+# v0.2.1
 
-- Fixes pattern transition lag under certain circumstances [#140](https://github.com/bazzinotti/snestracker/issues/140)
+![v0.2.1 new UI](./gfx/v0.2.1.png)
+
 - Updated UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
-- ?
+
+Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
 
 # v0.2.0
 
-Available only to [Patreon Supporters](https://patreon.snestracker.com).
+Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
 
 ## Bug Fixes
 
