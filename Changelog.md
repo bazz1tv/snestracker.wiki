@@ -3,6 +3,7 @@
 ![v0.2.1 new UI](./gfx/v0.2.1.png)
 
 - Updated UI as per [#142](https://github.com/bazzinotti/snestracker/issues/142)
+- Add Wiki, Soundcloud, and Twitter links to the About Menu.
 
 Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
 
