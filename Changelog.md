@@ -15,8 +15,6 @@ Available for a limited time only to [Patreon Supporters](https://patreon.snestr
 
 # v0.2.0
 
-Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
-
 ## Bug Fixes
 
 - Fix crash when Preferences.ini Recent File entry is corrupt [#139](https://github.com/bazzinotti/snestracker/issues/139)
