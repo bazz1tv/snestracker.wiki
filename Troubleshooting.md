@@ -10,5 +10,6 @@
 
 * **My BRR sample doesn't sound right!** Try a different note. Samples can sound terrible and sometimes even unrecognisable when played at the wrong pitch. Also, the ADSR Instrument settings you specify will hugely affect the sound.
 
+* **I added a new instrument and suddenly everything sounds messed up!** You may have run out of memory. Enter the `Song Settings` panel and try reducing Echo Delay value, as this can use a lot of memory.
 ### Related links
 * [Keyboard shortcuts](Keyboard-Shortcuts)
