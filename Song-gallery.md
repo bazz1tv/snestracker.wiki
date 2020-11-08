@@ -2,7 +2,7 @@
 
 Share your music with the SNES Tracker community, and beyond! Simply add your songs to this splendid little page.  
 
-| Date added | Song | Made by | Description |
+| Date | Song | Made by | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | 08 Nov 2020  |  **DKR Lobby Theme** [[.sts](https://mega.nz/file/BKIklbyY#gxQ-_qbKxuE808CgiVKP0NrXZM45jtVXv54Nku1AROc)] [[SoundCloud](https://soundcloud.com/rowmania/lobby-theme-diddy-kong-racing-snes-demake)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | Catchy tune from Diddy Kong Racing (N64), "demade" for the SNES. |
 | 13 Oct 2020  |  **Slip Away** [[SoundCloud](https://soundcloud.com/rowmania/slip-away-16-bit-mix-dj-rowmania)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | This slice of 126bpm piano magic will have you dancin' round your handbag in no time. |
