@@ -4,6 +4,7 @@ Share your music with the SNES Tracker community, and beyond! Simply add your so
 
 | Date | Song | Made by | Description |
 | ------------- | ------------- | ------------- | ------------- |
+| 12 Nov 2020  |  **SFII Char. Select** [[.sts](https://mega.nz/file/gaZBwCbJ#Dlbg3D2hWBc9vzW5ja7J2MEke24BjV8ICHqw0Qd_9Cw)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | Round one, fight!!! |
 | 08 Nov 2020  |  **DKR Lobby Theme** [[.sts](https://mega.nz/file/BKIklbyY#gxQ-_qbKxuE808CgiVKP0NrXZM45jtVXv54Nku1AROc)] [[SoundCloud](https://soundcloud.com/rowmania/lobby-theme-diddy-kong-racing-snes-demake)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | Catchy tune from Diddy Kong Racing (N64), gloriously "demade" for the SNES. |
 | 13 Oct 2020  |  **Slip Away** [[SoundCloud](https://soundcloud.com/rowmania/slip-away-16-bit-mix)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | This slice of 126bpm piano magic will have you _dancin' round yer handbag_ in no time. |
 | 27 Sep 2020  |  **Defeat the Beat** [[.sts](https://mega.nz/file/R6J3nABJ#dlfCPnATq1jJg1lrld_LwcjDEVOsB-oqaP2J5Tpx6dk)] [[.spc](https://cdn.discordapp.com/attachments/719408999019053111/759947884853723196/romeo_knight_-_defeat_the_beat.spc)] | Dippy | An Amiga .MOD tune composed by Romeo Knight, accurately turned into an .SPC file using SNES Tracker. |
