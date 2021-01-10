@@ -4,6 +4,7 @@ Share your music with the SNES Tracker community, and beyond! Simply add your so
 
 | Date | Song | Made by | Description |
 | ------------- | ------------- | ------------- | ------------- |
+| 10 Jan 2021  |  **Someone You Loved** [[SoundCloud](https://soundcloud.com/rowmania/someone-you-loved-16-bit)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | A chip cover of the  2018 Lewis Capaldi smash hit. |
 | 12 Nov 2020  |  **SFII Char. Select** [[.sts](./songs/SF2_Turbo_Character_Select_\[V6\]_-_DJ_Rowmania.sts)] [[.spc](./songs/SF2_Turbo_Character_Select_\[V6\]_-_DJ_Rowmania.spc)] [[SoundCloud](https://soundcloud.com/rowmania/street-fighter-ii-character-select)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | Round one, fight!!! |
 | 08 Nov 2020  |  **DKR Lobby Theme** [[.sts](./songs/DKR_Lobby_V3.72_-_DJ_Rowmania.sts)] [[SoundCloud](https://soundcloud.com/rowmania/lobby-theme-diddy-kong-racing-snes-demake)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | Catchy tune from Diddy Kong Racing (N64), gloriously "demade" for the SNES. |
 | 13 Oct 2020  |  **Slip Away** [[SoundCloud](https://soundcloud.com/rowmania/slip-away-16-bit-mix)] | 🅳🅹 ROᏇᗰᗩᑎIᗩ | This slice of 126bpm piano magic will have you _dancin' round yer handbag_ in no time. |
