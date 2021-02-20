@@ -1,3 +1,20 @@
+# v0.2.2
+
+## Bug Fixes
+- **!critical bug fix!** No more temporary hangup at runtime [#160](https://github.com/bazzinotti/snestracker/issues/160)
+- Wrong info was displayed in Zap Instrument's sample delete dialog [#151](https://github.com/bazzinotti/snestracker/issues/151)
+- Instr/Sample Name Length [#153](https://github.com/bazzinotti/snestracker/issues/153)
+
+## Convenience
+- Do not use INFINITE for default instrument Sustain Release [#146](https://github.com/bazzinotti/snestracker/issues/146)
+
+## Build System Improvements
+
+- Native Windows 64-bit compile support
+- 32-bit cross compile support (for win32 binaries)
+
+Binaries available at this time only to [Patreon Supporters](https://patreon.snestracker.com).
+
 # v0.2.1
 
 ![v0.2.1 new UI](./gfx/v0.2.1.png)
@@ -10,8 +27,6 @@ Under the Hood improvements:
 - Text objects can now control the background color
 - Sonic the Hedgehog now powers the Main_Window class (inside joke from SNES Tracker Twitch stream)
 - The background colors are properly located in the Colors UI array.
-
-Available for a limited time only to [Patreon Supporters](https://patreon.snestracker.com).
 
 # v0.2.0
 
