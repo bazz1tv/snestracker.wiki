@@ -17,4 +17,4 @@ Share your music with the SNES Tracker community, and beyond! Simply add your so
 
 Suggestion: link to your .sts, .spc, and/or opus/mp3, and add a short description, with your name.
 
-☁️For even more sonic ecstasy, check out the SNES Tracker SoundCloud page https://soundcloud.com/snestracker
+☁️For even more sonic ecstasy, check out the [SNES Tracker SoundCloud](https://soundcloud.com/snestracker)
