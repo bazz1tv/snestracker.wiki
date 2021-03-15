@@ -1,3 +1,30 @@
+# v0.2.3
+
+## New Feature - Pattern Naming
+
+As far as we know, SNES Tracker  v0.2.3 is the first music tracker software to have a pattern naming feature! In other words, this may be the first music tracker in the world to include pattern naming.
+
+Pattern naming makes it a lot easier to manage your musical ideas. Here are some pictures of the same song on v0.2.2, and then on v0.2.3 with some patterns named:
+
+BEFORE
+
+![before](./gfx/snestracker-pattern-naming-ex2.PNG)
+
+AFTER
+
+![after](./gfx/snestracker-pattern-naming-ex1.PNG)
+
+## Bug Fixes
+
+- fixes [#128](https://github.com/bazzinotti/snestracker/issues/128) - Automatic appending of file extension to saved files
+- (Licensing) give pcx2snes MIT license with developer permission.
+- fixes [#161](https://github.com/bazzinotti/snestracker/issues/161) - Scroll Instruments box to top when loading a song
+- fixes [#162](https://github.com/bazzinotti/snestracker/issues/162) - Fixes "Numlock ON limits pattern editor functionality"
+- Fixes [#167](https://github.com/bazzinotti/snestracker/issues/167) -  [bug] Long BRR Filename overflows Sample Panel on Load
+- Fixes [#173](https://github.com/bazzinotti/snestracker/issues/173) - Recent Files displays incorrect auto-completed file extension file
+- fixes [#175](https://github.com/bazzinotti/snestracker/issues/175) - new pattern gets 0 length
+- Fixes [#127](https://github.com/bazzinotti/snestracker/issues/127) - Building Sub-Makefiles Properly
+
 # v0.2.2
 
 ## Bug Fixes
