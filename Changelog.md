@@ -1,3 +1,7 @@
+# v0.2.4
+
+New Feature - Pitch Modulation (PMOD)
+
 # v0.2.3
 
 ## New Feature - Pattern Naming
